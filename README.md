@@ -7,10 +7,9 @@ Réalisé par : **Mayssa Dhahri** – École Polytechnique de Sousse – 2026/20
 
 ## URLs en ligne (Défi 3)
 
-| Partie | URL |
-|---|---|
-| Front React (Vercel) | `https://A-REMPLIR.vercel.app` |
-| API Express (Render) | `https://A-REMPLIR.onrender.com/api/health` |
+| Front React (Vercel) | https://mern-blog-gemini.vercel.app |
+| API Express (Render) | https://mern-blog-gemini.onrender.com/api/health |
+| Base de données | MongoDB Atlas (cluster M0, base `mern_blog`) |
 
 ## Ce qui a été fait
 
@@ -35,3 +34,5 @@ npm run dev               # terminal 2 : React sur http://localhost:5173
 Compte de test : `etudiant@polytecsousse.tn` / `mern2026`
 
 Sans clé Gemini, l'application marche quand même en **mode démo**.
+
+
