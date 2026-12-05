@@ -1,4 +1,5 @@
 import 'dotenv/config'; // Ligne 1 : charge GEMINI_API_KEY, MONGO_URI... depuis .env
+import dns from 'node:dns';
 import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
@@ -8,7 +9,7 @@ import { protect } from './middleware/authMiddleware.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-
+dns.setServers(['8.8.8.8', '1.1.1.1']);
 app.disable('x-powered-by');
 app.set('trust proxy', 1); // Render passe par un proxy : necessaire pour la vraie IP (rate-limit)
 
